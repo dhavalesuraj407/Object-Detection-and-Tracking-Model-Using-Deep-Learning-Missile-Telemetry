@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "772054182296",
+    "firebase_url": "https://missile-detection-6a6e5-default-rtdb.firebaseio.com",
+    "project_id": "missile-detection-6a6e5",
+    "storage_bucket": "missile-detection-6a6e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772054182296:android:911521556a7b17da0f23ed",
+        "android_client_info": {
+          "package_name": "com.example.missiledetection"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZ1ROuJYz3o3NtwPqCYnUUba1VgtifhP0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
